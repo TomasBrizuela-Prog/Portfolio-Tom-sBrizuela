@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tomás Brizuela – Desarrollador full stack</title>
+<meta name="description" content="Portfolio de Tomás Brizuela, desarrollador full stack de Córdoba, Argentina. Java, Spring Boot, Angular, Node y TypeScript.">
+<meta property="og:title" content="Tomás Brizuela – Desarrollador full stack">
+<meta property="og:description" content="Proyectos, experiencia y contacto.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232440B3'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'%3ETB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F5F2}
+html{scroll-behavior:smooth}
+a{color:#2440B3}a:hover{color:#15171C}
+a:focus-visible,button:focus-visible{outline:2px solid #2440B3;outline-offset:3px}
+.costume{transition:opacity .35s ease,transform .45s cubic-bezier(.2,.9,.3,1.3)}
+.bob{animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-7px)}}
+.orbit{position:absolute;left:50%;top:42%;width:0;height:0;animation:orbit 3.6s linear infinite}
+.critter{animation:orbit 3.6s linear infinite reverse}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.rider{transition:top .25s ease-out}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bob,.orbit,.critter{animation:none}.costume,.rider{transition:none}}
+@media (max-width:1000px){.rail{display:none !important}}
+@media (min-width:1001px) and (max-width:1420px){.wrap{padding-right:140px !important}}
+@media (max-width:760px){.contact-grid{grid-template-columns:1fr !important}.row{flex-direction:column !important}.big{font-size:64px !important}.side{flex-basis:auto !important}}
+.zoomable{cursor:zoom-in;transition:transform .25s ease,box-shadow .25s ease}
+.zoomable:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(21,23,28,.16)}
+.lb{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:4vh 4vw;background:rgba(21,23,28,.42);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);opacity:0;transition:opacity .25s ease;cursor:zoom-out}
+.lb.open{opacity:1}
+.lb img{max-width:min(1180px,90vw);max-height:84vh;width:auto;height:auto;border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.35);transform:scale(.94);transition:transform .3s cubic-bezier(.2,.9,.3,1.1);cursor:default}
+.lb.open img{transform:scale(1)}
+.lb button{position:absolute;top:22px;right:26px;width:44px;height:44px;border-radius:50%;border:0;background:#F4F5F2;color:#15171C;font:600 20px 'Schibsted Grotesk',sans-serif;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.lb,.lb img,.zoomable{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap" style="font-family:'Schibsted Grotesk',sans-serif;color:#15171C;background:#F4F5F2;display:flex;justify-content:center;gap:24px;padding:0 24px">
+
+<div style="flex:1 1 auto;max-width:1120px;min-width:0">
+
+<header style="display:flex;justify-content:space-between;align-items:center;padding:28px 0;border-bottom:1px solid #D9DCD5;flex-wrap:wrap;gap:16px">
+<span style="font-weight:700;font-size:17px">Tomás Brizuela</span>
+<nav style="display:flex;gap:28px;font-size:15px;flex-wrap:wrap">
+<a href="#proyectos" style="color:#15171C;text-decoration:none">Proyectos</a>
+<a href="#sobre-mi" style="color:#15171C;text-decoration:none">Sobre mí</a>
+<a href="#experiencia" style="color:#15171C;text-decoration:none">Experiencia</a>
+<a href="#contacto" style="color:#15171C;text-decoration:none">Contacto</a>
+</nav>
+</header>
+
+<section id="inicio" style="padding:96px 0 88px">
+<h1 class="big" style="margin:0;font-size:136px;line-height:0.92;font-weight:800;letter-spacing:-0.045em">Tomás<br>Brizuela</h1>
+<div class="row" style="display:flex;justify-content:space-between;align-items:flex-end;gap:48px;margin-top:48px">
+<p style="margin:0;max-width:580px;font-size:24px;line-height:1.4;color:#2A2E36">Desarrollador full stack en Córdoba, Argentina. Construyo aplicaciones web completas, desde la primera charla con el cliente hasta que el sistema está en producción.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<a href="#proyectos" style="background:#15171C;color:#FFFFFF;text-decoration:none;padding:14px 22px;border-radius:999px;font-size:15px;font-weight:600">Ver proyectos</a>
+<a href="assets/CV-Tomas-Brizuela.pdf" download style="border:1px solid #15171C;color:#15171C;text-decoration:none;padding:13px 22px;border-radius:999px;font-size:15px;font-weight:600">Descargar CV</a>
+</div>
+</div>
+</section>
+
+<div id="proyectos" style="border-top:2px solid #15171C;display:flex;justify-content:space-between;align-items:baseline;padding:24px 0 0;flex-wrap:wrap;gap:8px">
+<h2 style="margin:0;font-size:28px;font-weight:700">Proyectos</h2>
+<span style="font-size:15px;color:#5B616E">Cuatro trabajos, de equipos de 90 personas a proyectos propios</span>
+</div>
+
+<article id="aulaquest" style="padding:96px 0 88px;border-top:1px solid #C9CDC4">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:15px;color:#5B616E;flex-wrap:wrap"><span>Universidad, más de 90 desarrolladores</span><span>2026</span></div>
+<h3 style="margin:14px 0 0;font-size:64px;line-height:1;font-weight:800;letter-spacing:-0.04em">AulaQuest</h3>
+<p style="margin:16px 0 0;max-width:760px;font-size:22px;line-height:1.35;color:#2A2E36">Una plataforma educativa multiorganizacional donde el alumno tiene todo en una sola app: cursa, practica, rinde y avanza.</p>
+<div class="row" style="display:flex;gap:48px;margin-top:40px;align-items:flex-start">
+<div style="flex:1.25 1 0;min-width:0"><img loading="lazy" class="zoomable" tabindex="0" role="button" title="Ampliar" src="assets/aulaquest.webp" alt="Recorrido por AulaQuest: el mapa de islas por materia, el mundo del curso, la carga de apuntes, el modo arcade de preguntas, el editor con asistente de IA y el panel del profesor" style="display:block;width:100%;aspect-ratio:16 / 10;object-fit:cover;object-position:center;border-radius:14px;border:1px solid #D9DCD5;background:#10121A"></div>
+<div style="flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:14px"><p style="margin:0;font-size:17px;line-height:1.6;color:#2A2E36">Cada institución tiene su propio espacio dentro de la plataforma, con roles y permisos configurables, inicio de sesión con Google y GitHub y verificación en dos pasos.</p><p style="margin:0;font-size:17px;line-height:1.6;color:#2A2E36">Los alumnos siguen rutas de aprendizaje, programan en una app con forma de IDE que trae su propio agente de IA, rinden cuestionarios corregidos por la IA o por el docente y usan lo que ganan en un mercado con transacciones propio.</p><p style="margin:0;font-size:17px;line-height:1.6;color:#2A2E36">Por detrás son doce microservicios con API Gateway y comunicación por eventos, construidos por más de 90 desarrolladores.</p><a href="https://www.youtube.com/watch?v=KdUW7zKKMUc" target="_blank" rel="noopener" style="font-size:16px;font-weight:600;margin-top:4px">Ver la presentación completa (3:39)</a><dl style="margin:8px 0 0;display:flex;flex-direction:column;gap:16px;padding-top:20px;border-top:1px solid #D9DCD5">
+<div><dt style="font-size:14px;color:#5B616E">Mi rol</dt><dd style="margin:6px 0 0;font-size:17px;line-height:1.45">Desarrollo del servicio de desafíos de código</dd></div>
+<div><dt style="font-size:14px;color:#5B616E">Tecnologías</dt><dd style="margin:6px 0 0;font-size:17px;line-height:1.45">Java, Spring Boot, Angular, PostgreSQL, Neo4j, Docker</dd></div>
+</dl></div>
+</div>
+</article>
+<article id="ticking" style="padding:96px 0 88px;border-top:1px solid #C9CDC4">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:15px;color:#5B616E;flex-wrap:wrap"><span>Proyecto propio, trabajo final</span><span>En desarrollo</span></div>
+<h3 style="margin:14px 0 0;font-size:64px;line-height:1;font-weight:800;letter-spacing:-0.04em">Ticking</h3>
+<p style="margin:16px 0 0;max-width:760px;font-size:22px;line-height:1.35;color:#2A2E36">Entradas para recitales, partidos y teatro donde elegís tu asiento recorriendo el estadio en 3D.</p>
+<div class="row" style="display:flex;gap:48px;margin-top:40px;align-items:flex-start">
+<div style="flex:1.25 1 0;min-width:0"><img loading="lazy" class="zoomable" tabindex="0" role="button" title="Ampliar" src="assets/ticking.webp" alt="Recorrido por Ticking: el estadio en 3D, la elección de asientos, la vista desde la platea y la entrada con QR" style="display:block;width:100%;aspect-ratio:16 / 10;object-fit:cover;object-position:center;border-radius:14px;border:1px solid #D9DCD5;background:#E3E6EE"></div>
+<div style="flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:14px"><p style="margin:0;font-size:17px;line-height:1.6;color:#2A2E36">Antes de comprar ves el escenario desde tu lugar. Después, la entrada llega con un QR firmado que se valida en la puerta.</p><p style="margin:0;font-size:17px;line-height:1.6;color:#2A2E36">Tiene pago con Mercado Pago, fila virtual para los shows con más demanda y paneles para productoras y administradores.</p><dl style="margin:8px 0 0;display:flex;flex-direction:column;gap:16px;padding-top:20px;border-top:1px solid #D9DCD5">
+<div><dt style="font-size:14px;color:#5B616E">Mi rol</dt><dd style="margin:6px 0 0;font-size:17px;line-height:1.45">Diseño y desarrollo completo</dd></div>
+<div><dt style="font-size:14px;color:#5B616E">Tecnologías</dt><dd style="margin:6px 0 0;font-size:17px;line-height:1.45">Java, Spring Boot, Angular, 3D en el navegador, Docker</dd></div>
+</dl></div>
+</div>
+</article>
+<article id="fcs" style="padding:96px 0 88px;border-top:1px solid #C9CDC4">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:15px;color:#5B616E;flex-wrap:wrap"><span>Freelance, cliente en Ecuador</span><span>2026</span></div>
+<h3 style="margin:14px 0 0;font-size:64px;line-height:1;font-weight:800;letter-spacing:-0.04em">FCS</h3>
+<p style="margin:16px 0 0;max-width:760px;font-size:22px;line-height:1.35;color:#2A2E36">Plataforma de capacitación en seguridad alimentaria, hoy en producción.</p>
+<div class="row" style="display:flex;gap:48px;margin-top:40px;align-items:flex-start">
+<div style="flex:1.25 1 0;min-width:0"><img loading="lazy" class="zoomable" tabindex="0" role="button" title="Ampliar" src="assets/fcs.webp" alt="Recorrido por fcs.ec: inicio, planes para profesionales y empresas, catálogo y planes" style="display:block;width:100%;aspect-ratio:16 / 10;object-fit:cover;object-position:top;border-radius:14px;border:1px solid #D9DCD5;background:#E3E6EE"></div>
+<div style="flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:14px"><p style="margin:0;font-size:17px;line-height:1.6;color:#2A2E36">Empresas y profesionales eligen un plan, hacen los cursos a su ritmo y obtienen su certificación.</p><p style="margin:0;font-size:17px;line-height:1.6;color:#2A2E36">La hicimos en un equipo de cuatro, desde el relevamiento con el cliente y la propuesta técnica hasta el despliegue en AWS.</p><a href="https://fcs.ec" style="font-size:16px;font-weight:600;margin-top:4px">Visitar fcs.ec</a><dl style="margin:8px 0 0;display:flex;flex-direction:column;gap:16px;padding-top:20px;border-top:1px solid #D9DCD5">
+<div><dt style="font-size:14px;color:#5B616E">Mi rol</dt><dd style="margin:6px 0 0;font-size:17px;line-height:1.45">Desarrollo full stack en un equipo de cuatro</dd></div>
+<div><dt style="font-size:14px;color:#5B616E">Tecnologías</dt><dd style="margin:6px 0 0;font-size:17px;line-height:1.45">Angular, Node.js, TypeScript, PostgreSQL, AWS</dd></div>
+</dl></div>
+</div>
+</article>
+<article id="pokemon" style="padding:96px 0 88px;border-top:1px solid #C9CDC4">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:15px;color:#5B616E;flex-wrap:wrap"><span>Universidad, trabajo integrador</span><span>2026</span></div>
+<h3 style="margin:14px 0 0;font-size:64px;line-height:1;font-weight:800;letter-spacing:-0.04em">Pokémon TCG online</h3>
+<p style="margin:16px 0 0;max-width:760px;font-size:22px;line-height:1.35;color:#2A2E36">El juego de cartas para dos jugadores, con las reglas oficiales y chat en tiempo real.</p>
+<div class="row" style="display:flex;gap:48px;margin-top:40px;align-items:flex-start">
+<div style="flex:1.25 1 0;min-width:0"><img loading="lazy" class="zoomable" tabindex="0" role="button" title="Ampliar" src="assets/pokemon2.webp" alt="Armado de un mazo en Pokémon TCG: se agrega una carta, el sistema recomienda las 10 cartas que mejor combinan y se suman al mazo; cierra con un ataque en partida" style="display:block;width:100%;aspect-ratio:16 / 10;object-fit:cover;object-position:center;border-radius:14px;border:1px solid #D9DCD5;background:#10121A"></div>
+<div style="flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:14px"><p style="margin:0;font-size:17px;line-height:1.6;color:#2A2E36">Evoluciones, energías, ataques, estados especiales y cartas de premio, como en el juego físico.</p><p style="margin:0;font-size:17px;line-height:1.6;color:#2A2E36">El motor de juego está separado del framework, lo que permitió llegar a un 86% de cobertura de tests.</p><dl style="margin:8px 0 0;display:flex;flex-direction:column;gap:16px;padding-top:20px;border-top:1px solid #D9DCD5">
+<div><dt style="font-size:14px;color:#5B616E">Mi rol</dt><dd style="margin:6px 0 0;font-size:17px;line-height:1.45">Desarrollo full stack</dd></div>
+<div><dt style="font-size:14px;color:#5B616E">Tecnologías</dt><dd style="margin:6px 0 0;font-size:17px;line-height:1.45">Java, Spring Boot, Angular, MySQL, WebSocket</dd></div>
+</dl></div>
+</div>
+</article>
+
+<section id="sobre-mi" class="row" style="display:flex;gap:48px;padding:72px 0;border-top:2px solid #15171C">
+<h2 class="side" style="margin:0;flex:0 0 240px;font-size:28px;font-weight:700">Sobre mí</h2>
+<div style="flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:18px;max-width:680px">
+<p style="margin:0;font-size:20px;line-height:1.55">Tengo 23 años, soy de Córdoba y estoy terminando la Tecnicatura Universitaria en Programación en la UTN. Me gusta entender cómo funcionan los productos por dentro: no me alcanza con que algo ande, quiero saber por qué anda.</p>
+<p style="margin:0;font-size:20px;line-height:1.55">Antes de escribir código, entiendo el problema. Si tengo siete días para resolver algo, los primeros cuatro los paso pensando y analizando la solución. Cuando me pongo a desarrollar, ya sé qué voy a construir y por qué. Ahí la IA me ayuda a avanzar más rápido, pero las decisiones son mías.</p>
+<p style="margin:0;font-size:20px;line-height:1.55">En AppleCba aprendí a escuchar y a entender qué necesita realmente cada cliente antes de proponerle algo. Trabajando para FCS aprendí a moverme en un ambiente laboral real y a trabajar sobre un proyecto en producción, donde cada cambio llega a usuarios de verdad.</p>
+</div>
+</section>
+
+<section id="experiencia" class="row" style="display:flex;gap:48px;padding:72px 0;border-top:2px solid #15171C">
+<h2 class="side" style="margin:0;flex:0 0 240px;font-size:28px;font-weight:700">Experiencia</h2>
+<div style="flex:1 1 0;min-width:0;max-width:680px">
+<div style="display:flex;justify-content:space-between;gap:24px;padding:18px 0;border-bottom:1px solid #D9DCD5"><div><div style="font-size:19px;font-weight:600">Desarrollador full stack, FCS Ecuador</div><div style="font-size:15px;color:#5B616E;margin-top:4px">Freelance, remoto</div></div><span style="font-size:15px;color:#5B616E;white-space:nowrap">jun – nov 2026</span></div>
+<div style="display:flex;justify-content:space-between;gap:24px;padding:18px 0;border-bottom:1px solid #D9DCD5"><div><div style="font-size:19px;font-weight:600">Asesor de ventas, AppleCba</div><div style="font-size:15px;color:#5B616E;margin-top:4px">Córdoba</div></div><span style="font-size:15px;color:#5B616E;white-space:nowrap">oct 2024 – dic 2025</span></div>
+<div style="display:flex;justify-content:space-between;gap:24px;padding:18px 0"><div><div style="font-size:19px;font-weight:600">Tecnicatura Universitaria en Programación, UTN FRC</div><div style="font-size:15px;color:#5B616E;margin-top:4px">Trabajo final en curso</div></div><span style="font-size:15px;color:#5B616E;white-space:nowrap">2023 – 2026</span></div>
+</div>
+</section>
+
+<footer id="contacto" style="padding:88px 0 104px;border-top:2px solid #15171C">
+<h2 style="margin:0;font-size:44px;font-weight:800;letter-spacing:-0.03em;line-height:1.05">Contacto</h2>
+<p style="margin:14px 0 0;max-width:560px;font-size:18px;line-height:1.5;color:#2A2E36">Estoy buscando mi próximo equipo. Podés contactarme por cualquiera de estos medios.</p>
+<div class="contact-grid" style="margin-top:36px;display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));column-gap:48px;border-top:1px solid #D9DCD5">
+<a href="mailto:tomasbrizuela14@gmail.com" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid #D9DCD5;color:#15171C;text-decoration:none">
+<span style="display:flex;flex-direction:column;gap:4px;min-width:0"><span style="font-size:14px;color:#5B616E">Email</span><span style="font-size:20px;font-weight:600;overflow-wrap:anywhere">tomasbrizuela14@gmail.com</span></span>
+<span style="font-size:15px;font-weight:600;color:#2440B3;white-space:nowrap">Escribir</span>
+</a>
+<a href="https://www.linkedin.com/in/tomas-brizuela" target="_blank" rel="noopener" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid #D9DCD5;color:#15171C;text-decoration:none">
+<span style="display:flex;flex-direction:column;gap:4px;min-width:0"><span style="font-size:14px;color:#5B616E">LinkedIn</span><span style="font-size:20px;font-weight:600;overflow-wrap:anywhere">in/tomas-brizuela</span></span>
+<span style="font-size:15px;font-weight:600;color:#2440B3;white-space:nowrap">Ver perfil</span>
+</a>
+<a href="https://github.com/TomasBrizuela-Prog" target="_blank" rel="noopener" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid #D9DCD5;color:#15171C;text-decoration:none">
+<span style="display:flex;flex-direction:column;gap:4px;min-width:0"><span style="font-size:14px;color:#5B616E">GitHub</span><span style="font-size:20px;font-weight:600;overflow-wrap:anywhere">TomasBrizuela-Prog</span></span>
+<span style="font-size:15px;font-weight:600;color:#2440B3;white-space:nowrap">Ver repositorios</span>
+</a>
+<a href="assets/CV-Tomas-Brizuela.pdf" download style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid #D9DCD5;color:#15171C;text-decoration:none">
+<span style="display:flex;flex-direction:column;gap:4px;min-width:0"><span style="font-size:14px;color:#5B616E">Currículum</span><span style="font-size:20px;font-weight:600;overflow-wrap:anywhere">CV en PDF</span></span>
+<span style="font-size:15px;font-weight:600;color:#2440B3;white-space:nowrap">Descargar</span>
+</a>
+</div>
+</footer>
+</div>
+
+<aside class="rail" aria-label="Guía de la página" style="position:fixed;right:16px;top:0;width:110px;height:100vh;z-index:5">
+<div style="position:absolute;left:54px;top:70px;bottom:70px;width:2px;background:#D9DCD5"></div>
+<a class="dot" href="#inicio" aria-label="Ir a Inicio" style="position:absolute;left:49px;top:calc(0.0000 * (100vh - 140px) + 64px);width:12px;height:12px;border-radius:50%;background:#F4F5F2;border:2px solid #15171C;box-sizing:border-box;transition:background .2s"></a>
+<a class="dot" href="#aulaquest" aria-label="Ir a AulaQuest" style="position:absolute;left:49px;top:calc(0.1429 * (100vh - 140px) + 64px);width:12px;height:12px;border-radius:50%;background:#F4F5F2;border:2px solid #15171C;box-sizing:border-box;transition:background .2s"></a>
+<a class="dot" href="#ticking" aria-label="Ir a Ticking" style="position:absolute;left:49px;top:calc(0.2857 * (100vh - 140px) + 64px);width:12px;height:12px;border-radius:50%;background:#F4F5F2;border:2px solid #15171C;box-sizing:border-box;transition:background .2s"></a>
+<a class="dot" href="#fcs" aria-label="Ir a FCS" style="position:absolute;left:49px;top:calc(0.4286 * (100vh - 140px) + 64px);width:12px;height:12px;border-radius:50%;background:#F4F5F2;border:2px solid #15171C;box-sizing:border-box;transition:background .2s"></a>
+<a class="dot" href="#pokemon" aria-label="Ir a Pokémon TCG" style="position:absolute;left:49px;top:calc(0.5714 * (100vh - 140px) + 64px);width:12px;height:12px;border-radius:50%;background:#F4F5F2;border:2px solid #15171C;box-sizing:border-box;transition:background .2s"></a>
+<a class="dot" href="#sobre-mi" aria-label="Ir a Sobre mí" style="position:absolute;left:49px;top:calc(0.7143 * (100vh - 140px) + 64px);width:12px;height:12px;border-radius:50%;background:#F4F5F2;border:2px solid #15171C;box-sizing:border-box;transition:background .2s"></a>
+<a class="dot" href="#experiencia" aria-label="Ir a Experiencia" style="position:absolute;left:49px;top:calc(0.8571 * (100vh - 140px) + 64px);width:12px;height:12px;border-radius:50%;background:#F4F5F2;border:2px solid #15171C;box-sizing:border-box;transition:background .2s"></a>
+<a class="dot" href="#contacto" aria-label="Ir a Contacto" style="position:absolute;left:49px;top:calc(1.0000 * (100vh - 140px) + 64px);width:12px;height:12px;border-radius:50%;background:#F4F5F2;border:2px solid #15171C;box-sizing:border-box;transition:background .2s"></a>
+
+<div class="rider" id="rider" style="position:absolute;left:0;width:110px;top:20px;display:flex;flex-direction:column;align-items:center;gap:6px;pointer-events:none">
+<div class="bob" style="position:relative;width:84px;height:100px">
+<div class="costume" data-c="hola" style="position:absolute;inset:0"><svg viewBox="0 0 200 240" width="84" height="100" aria-hidden="true">
+<g stroke="#15171C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<line x1="100" y1="44" x2="100" y2="28"/><circle cx="100" cy="23" r="6" fill="#2440B3"/>
+<rect x="55" y="44" width="90" height="66" rx="18" fill="#E4E7EC"/>
+<rect x="65" y="118" width="70" height="64" rx="14" fill="#E4E7EC"/>
+<path d="M65 132 L46 160" fill="none"/><path d="M135 132 L158 104 L166 82" fill="none"/><circle cx="167" cy="76" r="8" fill="#E4E7EC"/>
+<rect x="78" y="182" width="14" height="26" rx="6" fill="#E4E7EC"/><rect x="108" y="182" width="14" height="26" rx="6" fill="#E4E7EC"/>
+<path d="M88 94 Q100 104 112 94" fill="none"/>
+</g>
+<circle cx="82" cy="75" r="7" fill="#15171C"/><circle cx="118" cy="75" r="7" fill="#15171C"/>
+</svg></div>
+<div class="costume" data-c="aula" style="position:absolute;inset:0"><svg viewBox="0 0 200 240" width="84" height="100" aria-hidden="true">
+<g stroke="#15171C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<line x1="100" y1="44" x2="100" y2="28"/><circle cx="100" cy="23" r="6" fill="#2440B3"/>
+<rect x="55" y="44" width="90" height="66" rx="18" fill="#E4E7EC"/>
+<rect x="65" y="118" width="70" height="64" rx="14" fill="#E4E7EC"/>
+<rect x="78" y="182" width="14" height="26" rx="6" fill="#E4E7EC"/><rect x="108" y="182" width="14" height="26" rx="6" fill="#E4E7EC"/>
+<circle cx="82" cy="75" r="13" fill="none"/><circle cx="118" cy="75" r="13" fill="none"/><line x1="95" y1="75" x2="105" y2="75"/>
+<path d="M92 98 Q100 102 108 98" fill="none"/>
+<path d="M65 134 L58 158 L70 166" fill="none"/><path d="M135 134 L142 158 L130 166" fill="none"/>
+<rect x="56" y="150" width="88" height="52" rx="5" fill="#2440B3"/>
+<line x1="46" y1="204" x2="154" y2="204"/>
+</g>
+<circle cx="82" cy="75" r="6" fill="#15171C"/><circle cx="118" cy="75" r="6" fill="#15171C"/>
+<text x="100" y="183" text-anchor="middle" font-family="monospace" font-size="20" font-weight="700" fill="#FFFFFF">&lt;/&gt;</text>
+</svg></div>
+<div class="costume" data-c="rock" style="position:absolute;inset:0"><svg viewBox="0 0 200 240" width="84" height="100" aria-hidden="true">
+<g stroke="#15171C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<line x1="100" y1="44" x2="100" y2="28"/><circle cx="100" cy="23" r="6" fill="#2440B3"/>
+<rect x="55" y="44" width="90" height="66" rx="18" fill="#E4E7EC"/>
+<path d="M52 56 L62 36 L72 50 L84 30 L96 48 L108 30 L120 50 L132 34 L140 50 L150 40 L148 60 Z" fill="#15171C"/>
+<rect x="65" y="118" width="70" height="64" rx="14" fill="#E4E7EC"/>
+<rect x="78" y="182" width="14" height="26" rx="6" fill="#E4E7EC"/><rect x="108" y="182" width="14" height="26" rx="6" fill="#E4E7EC"/>
+<rect x="68" y="66" width="28" height="18" rx="5" fill="#15171C"/><rect x="104" y="66" width="28" height="18" rx="5" fill="#15171C"/><line x1="96" y1="72" x2="104" y2="72"/>
+<path d="M86 96 Q100 108 114 96 Z" fill="#15171C"/>
+<path d="M65 132 L44 116 L40 96" fill="none"/>
+<path d="M135 132 L156 110 L160 88" fill="none"/>
+<rect x="132" y="52" width="58" height="34" rx="5" fill="#FFFFFF" transform="rotate(-12 161 69)"/>
+</g>
+<defs><linearGradient id="holo" x1="0" x2="1"><stop offset="0" stop-color="#7FE3F0"/><stop offset="0.5" stop-color="#C9B6F5"/><stop offset="1" stop-color="#FFC9A8"/></linearGradient></defs>
+<rect x="136" y="74" width="50" height="7" fill="url(#holo)" transform="rotate(-12 161 69)"/>
+<path d="M40 96 L36 84 M40 96 L46 84" stroke="#15171C" stroke-width="3.5" stroke-linecap="round"/>
+</svg></div>
+<div class="costume" data-c="poke" style="position:absolute;inset:0"><svg viewBox="0 0 200 240" width="84" height="100" aria-hidden="true">
+<g stroke="#15171C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<line x1="100" y1="44" x2="100" y2="34"/>
+<rect x="55" y="44" width="90" height="66" rx="18" fill="#E4E7EC"/>
+<path d="M58 56 Q60 24 100 24 Q140 24 142 56 Z" fill="#D8433B"/><path d="M54 54 Q100 78 146 54 Z" fill="#A8302A"/>
+<rect x="65" y="118" width="70" height="64" rx="14" fill="#E4E7EC"/>
+<rect x="78" y="182" width="14" height="26" rx="6" fill="#E4E7EC"/><rect x="108" y="182" width="14" height="26" rx="6" fill="#E4E7EC"/>
+<path d="M88 94 Q100 104 112 94" fill="none"/>
+<path d="M65 132 L50 150" fill="none"/>
+<path d="M135 132 L150 120" fill="none"/>
+<rect x="140" y="88" width="30" height="42" rx="4" fill="#F2C94C" transform="rotate(-20 155 109)"/>
+<rect x="148" y="86" width="30" height="42" rx="4" fill="#5B8DEF"/>
+<rect x="156" y="88" width="30" height="42" rx="4" fill="#FFFFFF" transform="rotate(20 171 109)"/>
+</g>
+<path d="M176 100 l3 7 7 1 -5 5 1 7 -6 -4 -6 4 1 -7 -5 -5 7 -1 z" fill="#F2C94C" transform="rotate(20 171 109)"/>
+<circle cx="82" cy="80" r="7" fill="#15171C"/><circle cx="118" cy="80" r="7" fill="#15171C"/>
+</svg><div class="orbit"><div style="position:absolute;left:44px;top:-13px"><div class="critter"><svg viewBox="0 0 40 32" width="32" height="26" aria-hidden="true"><g stroke="#15171C" stroke-width="2" stroke-linejoin="round"><path d="M9 15 Q0 5 4 2 Q13 4 14 12 Z" fill="#9FD9C9"/><path d="M31 15 Q40 5 36 2 Q27 4 26 12 Z" fill="#9FD9C9"/><circle cx="20" cy="19" r="11" fill="#3BB59B"/></g><circle cx="16" cy="18" r="2" fill="#15171C"/><circle cx="24" cy="18" r="2" fill="#15171C"/><path d="M17 23 Q20 25 23 23" stroke="#15171C" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></div></div></div></div>
+<div class="costume" data-c="fcs" style="position:absolute;inset:0"><svg viewBox="0 0 200 240" width="84" height="100" aria-hidden="true">
+<g stroke="#15171C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="55" y="44" width="90" height="66" rx="18" fill="#E4E7EC"/>
+<path d="M52 52 Q54 18 100 18 Q146 18 148 52 Z" fill="#F2C94C"/><line x1="44" y1="52" x2="156" y2="52"/><line x1="100" y1="18" x2="100" y2="34"/>
+<rect x="65" y="118" width="70" height="64" rx="14" fill="#E4E7EC"/>
+<rect x="78" y="182" width="14" height="26" rx="6" fill="#E4E7EC"/><rect x="108" y="182" width="14" height="26" rx="6" fill="#E4E7EC"/>
+<path d="M90 96 L110 96" fill="none"/>
+<path d="M65 132 L52 150" fill="none"/>
+<path d="M135 132 L118 152" fill="none"/>
+<rect x="100" y="126" width="48" height="62" rx="5" fill="#FFFFFF"/><rect x="114" y="120" width="20" height="10" rx="3" fill="#15171C"/>
+<path d="M108 146 l4 4 8 -8 M108 164 l4 4 8 -8" fill="none"/><line x1="126" y1="146" x2="140" y2="146"/><line x1="126" y1="164" x2="140" y2="164"/>
+</g>
+<circle cx="82" cy="76" r="7" fill="#15171C"/><circle cx="118" cy="76" r="7" fill="#15171C"/>
+</svg></div>
+<div class="costume" data-c="mail" style="position:absolute;inset:0"><svg viewBox="0 0 200 240" width="84" height="100" aria-hidden="true">
+<g stroke="#15171C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<line x1="100" y1="44" x2="100" y2="28"/><circle cx="100" cy="23" r="6" fill="#2440B3"/>
+<rect x="55" y="44" width="90" height="66" rx="18" fill="#E4E7EC"/>
+<rect x="65" y="118" width="70" height="64" rx="14" fill="#E4E7EC"/>
+<rect x="78" y="182" width="14" height="26" rx="6" fill="#E4E7EC"/><rect x="108" y="182" width="14" height="26" rx="6" fill="#E4E7EC"/>
+<path d="M86 92 Q100 108 114 92 Z" fill="#FFFFFF"/>
+<path d="M65 134 L58 152" fill="none"/><path d="M135 134 L142 152" fill="none"/>
+<rect x="52" y="140" width="96" height="60" rx="6" fill="#FFFFFF"/><path d="M52 144 L100 176 L148 144" fill="none"/>
+</g>
+<path d="M76 72 Q82 64 88 72 M112 72 Q118 64 124 72" stroke="#15171C" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg></div>
+</div>
+</div>
+</aside>
+
+</div>
+<script>
+(function(){
+  const ids=["inicio", "aulaquest", "ticking", "fcs", "pokemon", "sobre-mi", "experiencia", "contacto"];
+  const map={inicio:'hola',aulaquest:'aula',ticking:'rock',fcs:'fcs',pokemon:'poke','sobre-mi':'hola',experiencia:'hola',contacto:'mail'};
+  const rider=document.getElementById('rider');
+  const dots=[...document.querySelectorAll('.rail .dot')];
+  const costumes=[...document.querySelectorAll('.costume')];
+  const on='opacity:1;transform:translateY(0) scale(1)', off='opacity:0;transform:translateY(12px) scale(.9)';
+  let last=null;
+  function update(){
+    const d=document.documentElement, line=scrollY+innerHeight*0.4;
+    const tops=ids.map(id=>{const el=document.getElementById(id);return el?el.getBoundingClientRect().top+scrollY:0;});
+    const n=ids.length-1; let i=0;
+    while(i<n&&tops[i+1]<=line)i++;
+    let frac; const atEnd=scrollY>0&&scrollY+innerHeight>=d.scrollHeight-4;
+    if(atEnd){i=n;frac=1;} else if(i>=n)frac=1;
+    else frac=(i+Math.min(1,Math.max(0,(line-tops[i])/Math.max(1,tops[i+1]-tops[i]))))/n;
+    rider.style.top='calc('+frac.toFixed(4)+' * (100vh - 140px) + 20px)';
+    const sec=ids[i];
+    if(sec!==last){last=sec;const c=map[sec];
+      costumes.forEach(el=>{el.style.cssText='position:absolute;inset:0;'+(el.dataset.c===c?on:off);});
+      dots.forEach((el,k)=>{el.style.background=ids[k]===sec?'#2440B3':'#F4F5F2'; if(ids[k]===sec)el.setAttribute('aria-current','true'); else el.removeAttribute('aria-current');});
+    }
+  }
+  addEventListener('scroll',update,{passive:true}); addEventListener('resize',update); update();
+  const C={};
+  (function(){
+    this.openLb = (img) => {
+      if (document.querySelector('.lb')) return;
+      const last = document.activeElement;
+      const lb = document.createElement('div');
+      lb.className = 'lb';
+      lb.setAttribute('role', 'dialog');
+      lb.setAttribute('aria-modal', 'true');
+      lb.setAttribute('aria-label', img.alt);
+      const big = document.createElement('img');
+      big.src = img.src; big.alt = img.alt;
+      const btn = document.createElement('button');
+      btn.type = 'button'; btn.textContent = '✕'; btn.setAttribute('aria-label', 'Cerrar');
+      lb.append(big, btn);
+      document.body.appendChild(lb);
+      document.body.style.overflow = 'hidden';
+      requestAnimationFrame(() => lb.classList.add('open'));
+      btn.focus();
+      const close = () => {
+        lb.classList.remove('open');
+        document.removeEventListener('keydown', onKey);
+        setTimeout(() => { lb.remove(); document.body.style.overflow = ''; if (last) last.focus(); }, 250);
+      };
+      const onKey = (e) => { if (e.key === 'Escape') close(); };
+      document.addEventListener('keydown', onKey);
+      lb.addEventListener('click', (e) => { if (e.target !== big) close(); });
+    };
+    this.onZoomClick = (e) => {
+      const img = e.target.closest && e.target.closest('.zoomable');
+      if (img) this.openLb(img);
+    };
+    this.onZoomKey = (e) => {
+      const img = e.target.closest && e.target.closest('.zoomable');
+      if (img && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); this.openLb(img); }
+    };
+    document.addEventListener('click', this.onZoomClick);
+    document.addEventListener('keydown', this.onZoomKey);
+  }).call(C);
+})();
+</script>
+</body>
+</html>
